@@ -1,5 +1,3 @@
-# Week 2
-
 ## Job stories
 
 1. **Wanneer ik** een match zoek **wil ik** gekoppeld worden met iemand die dezelfde filmsmaak heeft als ik **zodat ik** zeker weet dat we iets gemeen hebben.
