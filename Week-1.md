@@ -1,4 +1,5 @@
 # contextual analysis
+Deze week draait vooral om het analyseren van de concurentie. Het duidelijk krijgen van de verschillende user goals en het opzetten van job stories en initiële ideeën.
 
 ## competitor analysis
 
@@ -54,7 +55,13 @@
 
 2. **Wanneer ik** met iemand chat **wil ik** iemand kunnen blokkeren **zodat ik** geen vervelende berichten kan ontvangen.
 
-3. **Wanneer ik** mijn profiel aanmaak **wil ik** foto's kunnen toevoegen **zodat ik** duidelijk kan laten zien wie ik ben.
+3. **Wanneer ik** mijn profiel instel **wil ik** foto's kunnen toevoegen **zodat ik** duidelijk kan laten zien wie ik ben.
+
+4. **Wanneer ik** mij registreer **wil ik** een character kunnen kiezen **zodat ik** zodat ik niet direct mijn uiterlijk hoef te tonen.
+
+5. **Wanneer ik** een character image kies **wil ik** zien met welk type personen ik wordt gematcht **zodat ik** bij mezelf kan nagaan of dit wel echt bij me past.
+
+6. **Wanneer ik** iemand een profielfoto request stuur **wil ik** een melding ontvangen wanneer deze persoon dit weigert **zodat ik** weet of de persoon geintresseerd is in mij.
 
 ## Design specifications
 
