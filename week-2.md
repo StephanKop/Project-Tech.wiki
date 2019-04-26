@@ -14,4 +14,6 @@
 
 6. **Wanneer ik** iemand een profielfoto request stuur **wil ik** een melding ontvangen wanneer deze persoon dit weigert **zodat ik** weet of de persoon geintresseerd is in mij.
 
-## Conceptontwikkeling
+## Conceptontwikkeling - Nate
+
+Nate is een dating app die focust om mensen met dezelfde filmsmaak aan elkaar te binden. De naam komt voort uit een combinatie tussen Netflix en date. Een belangrijk feature binnen Nate is de mogelijkheid om je profielfoto te "hiden" van matches. Deze wordt pas zichtbaar als zei een profielfoto request sturen.
