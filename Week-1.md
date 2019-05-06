@@ -69,15 +69,15 @@ Het design zal dicht bij het ontwerp van netflix liggen. Er zal veel worden gewe
 
 ## Mood board
 
-![Mood board](https://github.com/superstephan1/Project-Tech/blob/master/moodboard.png)
+![Mood board](https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/moodboard.png)
 
 ## Persona 1
 
-![Persona 1](https://github.com/superstephan1/Project-Tech/blob/master/persona%201.png)
+![Persona 1](https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/persona%201.png)
 
 ## Persona 2
 
-![Persona 2](https://github.com/superstephan1/Project-Tech/blob/master/persona%202.png)
+![Persona 2](https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/persona%202.png)
 
 
 
