@@ -30,7 +30,7 @@ De Job stories zijn eigenlijk op te delen in 2 verschillende features. Het regis
 
 Aan de hand van de usability test heb ik besloten om het match scherm een extra menu balk te geven. Hierdoor kan de gebruiker gemakkelijker navigeren naar de profiel pagina, chat pagina, en notificatie pagina. Aan de hand van de feedback van Rowin heb ik toch besloten om geen terugknop te verwerken binnen de app. Aangezien dit naar mijn kennis tegen de best practices van een webbrowser is.
 
-![bottombar](https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/bottombar.png)
+<img src="https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/bottombar.png" width="200" height="400">
 
 ## Verwachte technische obstakels.
 
