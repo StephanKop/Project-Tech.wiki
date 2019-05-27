@@ -18,13 +18,13 @@ De Job stories zijn eigenlijk op te delen in 2 verschillende features. Het regis
 
 ### request
 
-1. **Wanneer ik** iemand een profielfoto request stuur **wil ik** in mijn chat overzicht de profielfoto kunnen zien **zodat ik** weet of de persoon geintresseerd is in mij.
+1. **Wanneer ik** iemand een profielfoto request stuur **wil ik** in mijn match overzicht de profielfoto kunnen zien **zodat ik** weet of de persoon geintresseerd is in mij.
 
 2. **Wanneer ik** iemand een profielfoto request stuur **wil ik** eerst weten wat hier de gevolgen van zijn **zodat ik** precies weet wat voor gevolgen mijn actie heeft.
 
-3. **Wanneer ik** een profielfoto request krijg **wil ik** deze binnen de chat van deze persoon kunnen beantwoorden **zodat ik** niet terug hoef naar het overzicht scherm.
+3. **Wanneer ik** een profielfoto request krijg **wil ik** deze binnen de chat kunnen beantwoorden **zodat ik** niet terug hoef naar het overzicht scherm.
 
-4. **Wanneer ik** een profielfoto request krijg wanneer ik niet actief ben **wil ik** de request als een notificatie binnen de applicatie ontvangen **zodat ik** niet elke chat door hoef te kijken van wie die was.
+4. **Wanneer ik** een profielfoto request krijg wanneer ik niet actief ben **wil ik** de request als een notificatie binnen de applicatie ontvangen **zodat ik** snel kan zien van wie die is.
 
 ## Aanpassingen aan de hand van de usability test
 
