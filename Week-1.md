@@ -63,6 +63,14 @@ Deze week draait vooral om het analyseren van de concurentie. Het duidelijk krij
 
 6. **Wanneer ik** iemand een profielfoto request stuur **wil ik** een melding ontvangen wanneer deze persoon dit weigert **zodat ik** weet of de persoon geintresseerd is in mij.
 
+## Requirement list (MoSCoW)
+De gebruiker wilt kunnen matchen door middel van persoonlijkheid in plaats van uiterlijk. (must have)
+De gebruiker wilt een profielfoto request kunnen sturen zodat zei kunnen zien met wie ze chatten. (must have)
+De gebruiker wilt notificaties ontvangen van profielfoto request. (should have)
+De gebruiker wilt zijn/haar profielfoto aan kunnen passen. (must have)
+De gebruiker wilt matches kunnen blokkeren van chatten. (could have)
+
+
 ## Design specifications
 
 Het design zal dicht bij het ontwerp van netflix liggen. Er zal veel worden gewerkt met transparantie, visuele dominantie door middel van tekst en grote afbeeldingen. 
