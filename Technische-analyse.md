@@ -180,6 +180,7 @@ MongoDB is een organisatie die alle diensten levert op het gebied van databases.
 SQL databases gebruiken structured query language voor het plaatsen en aanpassen van data. Dit is een veilige optie die gestructureerd data kan plaatsen. Dit kan echter ook restrictief zijn aangezien je gebonden bent aan database modellen. NOSQL is echter zeer dynamisch, data kan opgeslagen worden in zeer veel verschillende vormen.
 Met een NOSQL database kan je dus documenten aanmaken zonder eerst het model te definiëren. MongoDB maakt gebruik van NOSQL, dit heeft voor ons dus als voordeel dat het zeer flexibel met onze data omgaat.
 
-## Mijn structuur
-
 Source: https://medium.com/xplenty-blog/the-sql-vs-nosql-difference-mysql-vs-mongodb-32c9980e67b2
+
+## Mijn structuur
+<img src="https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/database.png" width="600" />
