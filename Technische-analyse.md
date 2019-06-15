@@ -12,6 +12,7 @@ In dit hoofdstuk leest u over mijn research naar de verschillende gebruikte tech
 * [Express](#Express)
 * [MongoDB](#MongoDB)
 * [Templating](#Templating)
+* [Deployment](#Deployment)
 
 # Local 
 
@@ -24,6 +25,10 @@ Je zult tijdens het developen hoogst waarschijnlijk veel tijd doorbrengen in de 
 <img src="https://i.imgur.com/ryqKZx3.png" width="600" />
 
 Zoals u kunt zien is mijn bovenstaande terminal zeer basic met alleen kleur aanpassingen om voor wat meer contrast te zorgen. Om dit te verwezelijken heb ik deze lijn in mijn .bash_profiles gezet `export PS1="\[\e[38;5;051;48;5;233m\]\u@\h \W $ \[\e[0m\]"`
+
+### Waar heb ik de terminal voor gebruikt?
+Ik heb de terminal vooral gebruikt om mijn project te starten (nodemon) en voor git interactie. Denk hierbij vooral aan het commiten van mijn code, switchen van branch en de status van mijn repo gebruiken. Hieronder ziet u mijn meest gebruikte commands.
+`nodemon`, `git status`, `git add .`, `git commit -m "commit message"`, `git checkout branch`. Uiteraard is de shell voor nog veel meer te gebruiken dan deze functies. Zo zit er in de terminal ook een ingebouwde text editor genaamd VIM. Hieronder leest u daar meer over.
 
 ## Editors
 
@@ -125,7 +130,7 @@ source: https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
 
 ## Mijn keuze: ES Lint
 
-Ik heb besloten om gebruik te maken van ES Lint omdat dit de meest geaccepteerde linter is. Ook sprak mij de configureerbaarheid van ES Lint aan. Hieronder ziet u mijn configuratie:
+Ik heb besloten om gebruik te maken van ES Lint omdat dit de meest geaccepteerde linter is. De configureerbaarheid van ES Lint sprak mij aan. Ook sprak mij de error weergave van ES Lint mij meer aan dan die van JS Hint. JS Hint gaf namelijk de error weer maar niet het bijbehorende lijnnummer. Hieronder ziet u mijn ES Lint configuratie:
 
 ```module.exports = {
     "env": {
@@ -247,3 +252,16 @@ EJS heeft zeer veel verschillende functies. Ik heb vooral gebruik gemaakt van pa
 ```
 
 Hierboven ziet u een klein deel van de code in mijn profiel pagina. U kunt bovenaan zien dat ik een header partial gebruik en data dynamisch render door middel van de fullProfile variabele.
+
+# Deployment
+
+Het deployen van je app is een grote stap. Het deployen naar een live omgeving kan nog wel eens ingewikkeld zijn. Wanneer je een statische website online zet is er meestal niet zoveel aan de hand. Echter aangezien wij werken met een echte applicatie met database connecties is dit wat lastiger. 
+
+## Services
+Tijdens de deployment van mijn applicatie heb ik gebruik gemaakt van 2 verschillende diensten, Zeit.now en Heroku. Zeit.now werdt mij aangeraden als de simpelste deployment service. Dit viel echter tegen en na een aantal onsuccesvolle pogingen ben ik overgestapt naar Heroku. Deze service werkte voor mij een stuk beter. Ik heb Heroku gekoppeld aan mijn Github repository. Hierdoor wordt mijn live versie elke keer bijgewerkt als ik een commit push naar mijn master branch in mijn repository. 
+
+## Key values 
+Een belangrijk onderdeel van het live zetten van je applicatie zijn de key values. Dit is de data die je in de .env bestanden van je project hebt staan. Denk aan database links etc. Zonder deze data kan je applicatie niet werken in een live omgeving. 
+
+## Nate op heroku
+https://project-tech-nate.herokuapp.com/
