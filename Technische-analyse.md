@@ -5,11 +5,13 @@ In dit hoofdstuk leest u over mijn research naar de verschillende gebruikte tech
 * [Local](#Local)
 * [Terminal](#Terminal)
 * [Editors](#Editors)
+* [Github](#Github)
 * [Linters](#Linters)
 * [Node.JS](#NodeJS)
 * [NPM](#NPM)
 * [Express](#Express)
 * [MongoDB](#MongoDB)
+* [Templating](#Templating)
 
 # Local 
 
@@ -17,10 +19,11 @@ Als beginnende developer is het belangrijk om eerst een fijne enviroment voor je
 
 ## Terminal
 
-Je zult tijdens het developen hoogst waarschijnlijk veel tijd doorbrengen in de cli (command line interface). Dit is in het begin nogal een uitdagende omgeving. Weinig visuele feedback en geen vensters om doorheen te klikken. Het is dus belangrijk dat je jezelf goed thuisvoelt binnen deze terminal. Je kunt hier een hoop aan customizen. je kunt bijvoorbeeld aliassen maken voor commands, kleuren aanpassen etc. Persoonlijk houd ik het liever zo "stock" als mogelijk. Wanneer ik met een issue bezig ben en ik gebruik het internet voor oplossingen wil ik direct die tips kunnen volgen zonder rekening te houden met de aanpassingen die ik heb gemaakt. 
-![custom terminal](https://i.stack.imgur.com/jAigj.png)
+Je zult tijdens het developen hoogst waarschijnlijk veel tijd doorbrengen in de cli (command line interface). Dit is in het begin nogal een uitdagende omgeving. Weinig visuele feedback en geen vensters om doorheen te klikken. Het is dus belangrijk dat je jezelf goed thuisvoelt binnen deze terminal. Je kunt hier een hoop aan customizen. je kunt bijvoorbeeld aliassen maken voor commands, kleuren aanpassen etc. Persoonlijk houd ik het liever zo "stock" als mogelijk. Wanneer ik met een issue bezig ben en ik gebruik het internet voor oplossingen wil ik direct die tips kunnen volgen zonder rekening te houden met de aanpassingen die ik zelf heb gemaakt (denk aan aliasses). De enige aanpassing die ik heb gemaakt is de kleur van de tekst. 
 
-Bovenstaande afbeelding is niet mijn terminal aangezien ik hem zo stock mogelijk houd.
+<img src="https://i.imgur.com/ryqKZx3.png" width="600" />
+
+Zoals u kunt zien is mijn bovenstaande terminal zeer basic met alleen kleur aanpassingen om voor wat meer contrast te zorgen. Om dit te verwezelijken heb ik deze lijn in mijn .bash_profiles gezet `export PS1="\[\e[38;5;051;48;5;233m\]\u@\h \W $ \[\e[0m\]"`
 
 ## Editors
 
@@ -46,12 +49,29 @@ Een text editor is ook een belangrijke overweging om te maken. Je schrijft hier 
 * Good documentation because of the release in 1991
 * Learning curve higher than other text editors
 
+
+source: https://medium.com/@m_ko/comparison-of-the-best-text-editors-for-web-developers-8562cc948a85
+
 ## Mijn keuze: Visual studio code
-Ik maak gebruik van visual studio code. Dit komt voornamelijk door de goede ondersteuning in de dev community. Persoonlijk vind ik de ingebouwde terminal erg fijn. Hierdoor hoef je niet steeds van schermen te switchen. 
+Ik maak gebruik van visual studio code. Dit komt voornamelijk door de goede ondersteuning in de dev community. Persoonlijk vind ik de ingebouwde terminal erg fijn. Hierdoor hoef je niet steeds van schermen te switchen. Binnen visual studio code maak ik gebruik van een aantal extensions. Dit zijn onder andere HTML5-Boilerplate, om gemakkelijk snel html5 bestanden op te zetten. Beautify, om code na een avond hard werken weer even netjes te krijgen. Markdown preview, om markdown bestanden te bekijken zonder ze in de browser te openen en StyleLint, een linter voor mijn css. Hieronder leest u meer over linters.
 
 <img src="https://i.imgur.com/sxcCms8.png"  />
 
-## Linters 
+# Github
+Binnen mijn project maak ik gebruik van Github. Github is een populaire website waar open source code kan worden gedeeld. Github maakt ook gebruik van code history in de vorm van commits. Door middel van deze commits kan je precies zien wat er gedaan is binnen een project. Deze commits kan je ook zien als een vorm van backup. Als je een fout constateert kan je terug gaan naar een commit waar het nog werkte. 
+
+## Github flow
+Op de afbeelding hieronder ziet u een github flow. Door een feature branch te maken van de master kan je zorgeloos werken aan een feature zonder dat een project in productie veranderd wordt. Wanneer de feature af is kan de gebruiker een pull request aanmaken die de feature branch in de master branch pulled. Deze request wordt gereviewd door andere personen, en besproken. Wanneer de feature goedgekeurd is kan deze gemerged worden in de master branch.
+
+<img src="https://cdn-images-1.medium.com/max/1600/1*iHPPa72N11sBI_JSDEGxEA.png"  />
+
+## Hoe gebruik ik Github binnen mijn eigen project?
+Binnen mijn eigen project heb ik eigenlijk alleen gebruik gemaakt van de commits. Ik heb constant gewerkt in de master branch en ik heb geen gebruik gemaakt van issues of pull requests. Dit heeft als reden dat ik de enige ben die aan dit project heeft gewerkt. Ik had gebruik kunnen maken van verschillende branches om verschillende onderdelen van mijn applicatie te ontwikkelen, ik vond het echter makkelijker om in 1 branch te werken om beter het overzicht te kunnen houden.
+
+## Hoe gebruik ik Github binnen het team project?
+Het team project was echter wel anders. Hier maakte we wel degelijk beter gebruik van de github flow. We hebben per feature een branch aangemaakt. Wanneer de feature klaar was kon de gene die aan de feature heeft gewerkt een pull request aanmaken om de branch te laten pullen in de master branch. Issues werden vooral gebruikt om probleemstukken te bespreken of informatie te delen. 
+
+# Linters 
 
 Code linten is een manier om je code aan een kwaliteits standaard te laten voldoen. Er zijn veel verschillende linters die elk ook nog voor verschillende talen werken. Hieronder zie je een vergelijking tussen verschillende JS linters. 
 
@@ -99,6 +119,10 @@ Code linten is een manier om je code aan een kwaliteits standaard te laten voldo
 * Needs initial configuration to get started
 * A bit slow
 
+Pro's en con's zijn geciteerd van onderstaande website:
+
+source: https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
+
 ## Mijn keuze: ES Lint
 
 Ik heb besloten om gebruik te maken van ES Lint omdat dit de meest geaccepteerde linter is. Ook sprak mij de configureerbaarheid van ES Lint aan. Hieronder ziet u mijn configuratie:
@@ -127,9 +151,8 @@ Ik heb besloten om gebruik te maken van ES Lint omdat dit de meest geaccepteerde
 }; 
 ```
 
-Pro's en con's zijn geciteerd van onderstaande website:
-
-source: https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49
+## CSS Linter
+Voor mijn css maak ik gebruik van de stylelint plugin in visual studio code. Dit is een relatief basic linter met een default rule set. Deze kunnen echter zoals ES lint aangepast worden binnen de settings van VScode.
 
 # NodeJS
 
@@ -182,5 +205,45 @@ Met een NOSQL database kan je dus documenten aanmaken zonder eerst het model te 
 
 Source: https://medium.com/xplenty-blog/the-sql-vs-nosql-difference-mysql-vs-mongodb-32c9980e67b2
 
+## MongoDB atlas (DBaaS)
+MongoDB atlas is een service die het mogelijk maakt om een cluster te maken waar je jouw database kan draaien. Dit heeft als voordeel dat je niet altijd je local database hoeft te runnen om toegang te hebben tot je database. Het is wel belangrijk dat wanneer je de database omzet van local naar DBaaS de uri veranderd van localhost naar de link naar je cluster binnen je applicatie, anders blijft je applicatie alles naar de locale database schrijven. 
+
 ## Mijn structuur
+
+Hieronder ziet u het schema van mijn database structuur. Mijn structuur bestaat uit 3 collections. Login, Reg1, en avatars. In de login collection wordt de data van het inlog formulier opgeslagen. In de Reg1 collection worden de gegevens van de gebruiker opgeslagen die ingevuld worden in het registratieformulier. Deze data kan later in de app gewijzigd worden. In avatars staan de verschillende avatars met 3 verschillende traits. later in de app worden deze avatars gematched aan gebruikers met dezelfde traits. 
+
 <img src="https://github.com/superstephan1/Project-Tech/blob/master/projectFiles/database.png" width="600" />
+
+## Login schema
+
+Hieronder ziet u mijn login schema. Met een if statement vergelijk ik de data uit het login formulier met de data uit de reg1 collection. Wanneer hiervoor een gebruiker wordt gevonden met de find() functie wordt de gebruiker doorgestuurd naar de overzichtspagina.
+
+<img src="https://i.imgur.com/Rk99UDc.png" width="600" />
+
+# Templating
+
+Een templating engine zorgt ervoor dat je statische pagina's kan gebruiken binnen je applicatie. Doordat wij gebruik maken van express kunnen wij ook deze templating engines implementeren. Er zijn net zoals linters veel opties voor templating engines. Zo maakt Express standaard gebruik van Jade. Andere templating engines zijn onder andere EJS en Handlebars. Ik heb voor EJS gekozen omdat die markup het meeste lijkt op standaard HTML. 
+
+## EJS, hoe werkt dat?
+EJS heeft zeer veel verschillende functies. Ik heb vooral gebruik gemaakt van partials en het dynamisch renderen van variabelen. Partials kun je zien als modules. Deze kun je dan inladen in de pagina zodat die dynamisch opgebouwd kan worden. Zo heb ik vooral mijn headers gerendered door middel van de partials. 
+
+```
+<% include partials/headers/logoutHeader %>
+        <form class="mainform" action="profile" method="POST">
+                        <fieldset>
+                           <legend>Hi <b><%=fullProfile[0].username%></b>, oftwel <b><%=fullProfile[0].choice%></b> pas hier je profiel aan!</legend>
+                            <img class="editprofileimage" src="../static/images/avatars/avatarplaceholder.png">
+                            <label for="profielfoto">Kies hier je nieuwe profielfoto</label>
+                            <input type="file" id="profielfoto" name="profielfoto" accept="image/png, image/jpeg">
+                            <textarea name="description" cols="109" rows="5"><%=fullProfile[0].description%></textarea>
+                            <select name="genre" id="avatar">
+                                <option value="Geen geselecteerd"><%=fullProfile[0].genre%></option>
+                                <option value="syfy">syfy</option>
+                                <option value="romance">romance</option>
+                                <option value="adventure">adventure</option>
+                                <option value="action">action</option>
+                                <option value="horror">horror</option>
+                            </select>
+```
+
+Hierboven ziet u een klein deel van de code in mijn profiel pagina. U kunt bovenaan zien dat ik een header partial gebruik en data dynamisch render door middel van de fullProfile variabele.
