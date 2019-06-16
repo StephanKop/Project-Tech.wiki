@@ -1,4 +1,3 @@
-# Technische analyse
 In dit hoofdstuk leest u over mijn research naar de verschillende gebruikte technieken binnen mijn project. Ik leg de gebruikte technieken uit en beschrijf ik de gemaakte keuzes voor dit project.
 
 ## Inhoudsopgave
